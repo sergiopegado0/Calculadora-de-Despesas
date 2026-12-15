@@ -1,0 +1,31 @@
+# Byte-compiled / Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.installed.cfg
+*.egg
+build/
+dist/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Testing / coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# App runtime data & generated PDFs (dados pessoais)
+dados_orcamento.json
+relatorios/
+*.pdf
+
+# IDEs / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
